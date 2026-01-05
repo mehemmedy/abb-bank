@@ -96,14 +96,64 @@
     <main>
         <div class="main-1 pt-[100px] bg-[#f0f0f0]">
             <div class="main-1.1 lg:grid grid-cols-3 py-13 m-auto px-10 xl:px-45 grid-rows-2 gap-5">
-                <div class="col-start-1 col-end-3 row-start-1 relative row-end-2 p-7 rounded-3xl bg-[#1b63ed] ">
-                    <span class="bg-[#407cf0] p-1 rounded-[7px] text-white">Bayram gunleri</span><br>
-                    <p class="w-[50%] text-[32px] text-white my-4 font-bold">Bayram gunlerinde de xidmetinizdeyik!</p>
-                    <p class="w-[50%]  text-white mb-4">3 yanvar tarixinde fealiyyet gosteren filiallarimiza
-                        yaxinlasaraq xidmetlerimizden yararlanin.</p>
-                    <button class="p-3.5 rounded-[10px] bg-white">Daha etrafli</button>
-                    <img class="w-[40%] absolute right-0 top-0"
-                        src="/img/Bayram_Guenl_ri_mart_1_1000x1000_png_dc4f796355.png " alt="">
+                <div class="swiper mySwiper w-full h-full col-start-1 col-end-3 row-start-1  row-end-2 p-7 rounded-3xl">
+                    <div class="swiper-wrapper">
+                        <div
+                            class="col-start-1 col-end-3 row-start-1 relative row-end-2 p-7 rounded-3xl bg-[#1b63ed] swiper-slide">
+                            <span class="bg-[#407cf0] p-1 rounded-[7px] text-white">Bayram gunleri</span><br>
+                            <p class="w-[50%] text-[32px] text-white my-4 font-bold">Bayram gunlerinde de
+                                xidmetinizdeyik!</p>
+                            <p class="w-[50%]  text-white mb-4">3 yanvar tarixinde fealiyyet gosteren filiallarimiza
+                                yaxinlasaraq xidmetlerimizden yararlanin.</p>
+                            <button class="p-3.5 rounded-[10px] bg-white">Daha etrafli</button>
+                            <img class="!w-[40%] !h-auto mt-15 absolute right-0 top-0"
+                                src="/img/Bayram_Guenl_ri_mart_1_1000x1000_png_dc4f796355.png " alt="">
+                        </div>
+                        <div
+                            class="col-start-1 col-end-3 row-start-1 relative row-end-2 p-7 rounded-3xl bg-[#1b63ed] swiper-slide">
+                            <span class="bg-[#407cf0] p-1 rounded-[7px] text-white">Bayram gunleri</span><br>
+                            <p class="w-[50%] text-[32px] text-white my-4 font-bold">Bayram gunlerinde de
+                                xidmetinizdeyik!</p>
+                            <p class="w-[50%]  text-white mb-4">3 yanvar tarixinde fealiyyet gosteren filiallarimiza
+                                yaxinlasaraq xidmetlerimizden yararlanin.</p>
+                            <button class="p-3.5 rounded-[10px] bg-white">Daha etrafli</button>
+                            <img class="!w-[40%] !h-auto mt-15 absolute right-0 top-0"
+                                src="/img/Bayram_Guenl_ri_mart_1_1000x1000_png_dc4f796355.png " alt="">
+                        </div>
+                        <div
+                            class="col-start-1 col-end-3 row-start-1 relative row-end-2 p-7 rounded-3xl bg-[#1b63ed] swiper-slide">
+                            <span class="bg-[#407cf0] p-1 rounded-[7px] text-white">Bayram gunleri</span><br>
+                            <p class="w-[50%] text-[32px] text-white my-4 font-bold">Bayram gunlerinde de
+                                xidmetinizdeyik!</p>
+                            <p class="w-[50%]  text-white mb-4">3 yanvar tarixinde fealiyyet gosteren filiallarimiza
+                                yaxinlasaraq xidmetlerimizden yararlanin.</p>
+                            <button class="p-3.5 rounded-[10px] bg-white">Daha etrafli</button>
+                            <img class="!w-[40%] !h-auto mt-15 absolute right-0 top-0"
+                                src="/img/Bayram_Guenl_ri_mart_1_1000x1000_png_dc4f796355.png " alt="">
+                        </div>
+                        <div
+                            class="col-start-1 col-end-3 row-start-1 relative row-end-2 p-7 rounded-3xl bg-[#1b63ed] swiper-slide">
+                            <span class="bg-[#407cf0] p-1 rounded-[7px] text-white">Bayram gunleri</span><br>
+                            <p class="w-[50%] text-[32px] text-white my-4 font-bold">Bayram gunlerinde de
+                                xidmetinizdeyik!</p>
+                            <p class="w-[50%]  text-white mb-4">3 yanvar tarixinde fealiyyet gosteren filiallarimiza
+                                yaxinlasaraq xidmetlerimizden yararlanin.</p>
+                            <button class="p-3.5 rounded-[10px] bg-white">Daha etrafli</button>
+                            <img class="!w-[40%] !h-auto mt-15 absolute right-0 top-0"
+                                src="/img/Bayram_Guenl_ri_mart_1_1000x1000_png_dc4f796355.png " alt="">
+                        </div>
+                        
+                        
+                    </div>
+                    <div class="swiper-button-next"></div>
+                    <div class="swiper-button-prev"></div>
+                    
+                    <div class="autoplay-progress">
+                        <svg viewBox="0 0 48 48">
+                            <circle cx="24" cy="24" r="20"></circle>
+                        </svg>
+                        <span></span>
+                    </div>
                 </div>
                 <div
                     class="hidden lg:block relative col-start-3 col-end-4 row-start-1 row-end-2 rounded-3xl p-7 bg-white">
@@ -938,6 +988,31 @@
                     spaceBetween: 40,
                 },
             },
+        });
+        const progressCircle = document.querySelector(".autoplay-progress svg");
+        const progressContent = document.querySelector(".autoplay-progress span");
+        var swiper = new Swiper(".mySwiper", {
+            loop:true,
+            //spaceBetween: 30,
+            centeredSlides: true,
+            autoplay: {
+                delay: 2500,
+                disableOnInteraction: false
+            },
+            pagination: {
+                el: ".swiper-pagination",
+                clickable: true
+            },
+            navigation: {
+                nextEl: ".swiper-button-next",
+                prevEl: ".swiper-button-prev"
+            },
+            on: {
+                autoplayTimeLeft(s, time, progress) {
+                    progressCircle.style.setProperty("--progress", 1 - progress);
+                    progressContent.textContent = `${Math.ceil(time / 1000)}`;
+                }
+            }
         });
     </script>
 </body>
